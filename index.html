@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Atelier Quattro Canti</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:#2a2018;color:#fff5e4;font:18px/1.5 Calibri,"Gill Sans","Segoe UI",sans-serif}
+main{width:min(400px,100%)}h1{margin:0 0 6px;font:500 32px/1.15 "Trajan Pro",Georgia,serif}p{margin:0 0 22px;color:#eadfcb}
+html:lang(nl) [lang=en]:not(html),html:lang(en) [lang=nl]:not(html){display:none}
+label{display:block;margin-bottom:6px}
+input{width:100%;height:50px;padding:0 14px;border:2px solid #a08a68;border-radius:0;background:#1b140d;color:inherit;font:inherit}
+button{width:100%;min-height:50px;margin-top:12px;border:0;background:#f0b763;color:#2a2017;font-family:inherit;font-size:18px;font-weight:700;cursor:pointer}button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:2px solid #f0b763;outline-offset:3px}#msg{min-height:1.5em;margin:12px 0 0;color:#ffc9a8}
+</style>
+</head>
+<body>
+<main>
+<h1>Atelier Quattro Canti</h1>
+<p><span lang="en">This site is not open yet.</span><span lang="nl">Deze site is nog niet open.</span></p>
+<form id="f">
+<label for="pw"><span lang="en">Password</span><span lang="nl">Wachtwoord</span></label>
+<input id="pw" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required autofocus>
+<button id="go"><span lang="en">Open</span><span lang="nl">Openen</span></button>
+<p id="msg" role="status"></p>
+</form>
+<noscript>This page needs JavaScript. / Deze pagina heeft JavaScript nodig.</noscript>
+</main>
+<script>
+const L={"salt": "jWuVBei2MfSZPpaKxsTqAA==", "iter": 1000000, "chunk": 262144, "list": "br9XnmVrXkqoNQI43K3/AZEsKIi5HWklH7JCZ9CP42FljmLwu1nhDsFRlyxmsgwahDd+3D7nKo4+zIgXE4634LU5Kg3mdoJIajoHWa2gnG3viunY/q8U1GC+Lt6COY/K3F9EIjLtxNFtejQ+LaGoyBFOjJoiShgwI4YtsWe0TUsj1IiV5E4J72hcpr289nl2PDc3YSpCPJEoMXshdyYPwN7CkxfGwTcj23lvwqSYUGT52rI0YHF5kvL30bqOJ4//Ss/u9yJXnVBaSuwiJl+64PQxS2jChhS/RByx2Gvj2fbRojtpgiLDEVDI7TxjBVKK/c+1B6clBd7gsVpqfT0CLo5pMgBNloTcHl6h11wCFxzjChRiuDWpBe5e5ahe3IbMDbljCH4S6AW7myNVWfQS8bygfkccBiMrjkwiOrE0mVqg0OpyfcUGYzRQEYt7MRx5pGkhsiqtSSD92Ixw1nCG8PWaGrSH3TYAbITTxff2ItXbvBmdzy9QLW0Rwx6fWQNcygcWeE9jeFjEQNc/iH9qwTZRKcyMhNjL5TgBgcLvG0paWO4M9QbsbNVYgmhVq9WNuKbdGdyFmayzMZ6Y/Ea+Xvaux+UKQXw9KvOAM72ARL3R2r9EI7zWfsOvMuMWbR39UBqejsu2G2rQ7SLbSvnAbaTvI36FNSsqtjaOuR7F4gMVO3X/4pvVgR1Bd3VJV9EtPUcESQ/t9/R74lgtoTQ1jcwtrafycCtK/LrhwxGUG7j4oRPp6xTG7pPxB0YyJ16Hm450SZCfT1kKjuaNVqbv1qGmPOIh+e1v7l9w2zbZz86hIDQzlGlzCjnHf6mWQ11UXeLmsHKoyZ0fHfERs4bWqEI1x09von4J5Sb5OG3AqPSPtCcngQFCu+AeCsw7jw3Pikt1BkaNy7rms/176A5u4GJCzjBCVj7Wkb4EEXWG7p7v60iLh38gQdUFF8C7vFn8HS/CqMyqLVGoj2T7tzZd2VQVPAYby9Za2CjqMkQjI4pofAo/MEeDyjzhRO3EqE6Gw4d0VLOX3Z0hb9U4FP6E/hvXB+P1MU0SSvLs1aExRvL2BnzcfwRRm9qIMYdQJ7UcrVbfWGQl3d8i/UvxpUNaj9cIyI9aBwopkV5yfHW3Vn8pLF02Q3VvtrWhn5Q6PS3KiG2qEivGEuwKc95sxwgJ+XaR/Sp5/RvYGcgPkbZ9QHAW0sKpIw1Etqv4gdpShAmsqaDQuzUAKstCmyjosOJDJWBOYYZtbat6y4lo1Kku8nGCiA+aEk8Yr/DhFza0Gqf9A5yrYB432tDAFvXHiwgYqNY7V0Bi4v6QzdZW+o72X5hAn3mYed15Jbnf3xICo9VgOc1ADXNRUSLJgWcfGhpRdzJOdq+HFPYWKhf+JoLRL4J1TmQcMY51Q2F4lUvytmtqoabBcmIu0dPgXd9GD6r4qs6O3fTHMosT5prVaOwv5ohU3vYkZ4kWHcYnNU49Myy91No1zhEGlB5GexlqSHSHnoJMx/5qhgVmI5/pPbHXTcFZ5Gd1GHKaNRk3+TBsryTBe/edyKCbXHXPisPVqUStRzPSpqVlE/EsMFDTEO2lJRZ6YOHaXzNVrv2JpXJGS/3AQA1UZMqzwbPUQyzfhYxnKxikQjZrugV3qlgAPpccj5R/JNEZ2nsp0rhxrE0ZAepAbGI9yhdhDM50d9uwBGvsME63ZTN0h77KPBPXMVBO5CkjNirmZe0PaBWqqz1YGeljU645yFOAmYfUKZplL3FGOTTUhEDdRJ0g7y4t0uR4pgmltwF5jqVbci+LdFNF54aOsI9FroiqRIjlLyeQuIf7Nn6TGdTGrdhHtHpXYRO/M28AtAtOoqbqGNOyzOkMH1px8rFkZ32m5PlmWxtnRw5Q0fo5OQV0iGUdxuuRmDhTRmkx56/6xPWIm5F+MJG/CO84XjcpDkc7E6NSnNgljxKl3+hTYITm/ANYo4d8QWBxxQ0sG5fuZipp9MF8+8nDaJV41WpFau2r+ae6l5eXo85mnR/fMK3Oz2G1MiG5uacBcWWu1ArNhA6n3wW3TwCaH8kTQ+rQxRPw2Zi1eDOrBFzdLeM2LMGanGdw7BpM2Ii81gaY2jR2zk9JeF6i3W/DjCGOoB/s/wE9SJp3LPazCvWrMecXDeiHQSxltG2wSGnOLHwGMVGhGs7FzCwFq/HcTOKA09uCvgQYA0RvDfUAqB4GlRAMvlby8hvXhfBx+URKyV+CeFgo4HJgcr3SbyHQT/ij+zLAoOjrAkfbzy1z9jNuecqMXbx4R9Zx6a0azkrz4nfuSZgc92HW6vnz7njPWW0b9QGp9bX0uog227c/VBze07ndQ0pYJeAGnwWCA8IkJh+5ntCFPfrJJkW8Z4dO5koleVvNw/0UP/Bmc7sPx7eKdD7aY6nODCNsDoa4XFKAXcUdunhODzr+NtFEh9jOyUlxDon7JxXf7uFe5v/S/f4dCy3Isu4RD4qbZ4X2zOn8TwOPRnBUEqWCOhUNf2Tik6PDAvL8hchQWBO02uGvaDFSK0ZNTd43AwS7VU4XaOgTewNNvSZUe0BZHC9BsmTqAuE+l/sNUDil4mxLYOQBvJvC8YzjT2GBYnfjzWWeoNuEZwkQN290tzi+TEwwV6Vb8C/GXlyh75XOFuqeXbvIyZ9Lcz71YXykOXMiPvrWLWO4+Eo801NFIfDDRHoLWIs5CM7d6txsA80Fbf1m4Pn6mqGRYBTASjQINE/iqWzUdFj7c2NrWnqjXQSILzmsuHEi/cta+NmuZNNsMsv92h3MjgRqkp9EXW0MPB8U/E0v5H11XrViTAmQrQDfsGFj/FhGVYQTGzL68Zf1uxcVxLXeQVN8ChW96tzl6A0B9r6DTV2ZnH97flp94vbabrL3mJ8G8IU4fP0ZXKPGZlwcev99U9SyxCz0nfmM+/Frr7XejD1uKoehlIx+bOteNy4kYLvouwP8APBdFo5zd2KDEuJOY6C8M5X3hYjt03mYvnzkppT/Qw1f7Zu3t1b7T8QyHHnczwMrTyF/YVWw2zzXdXkt/Kw675CBtmucBa3jY5rNlO5GYBL3yeKb65vTwESbZs+aF8CxY+0m2v3NgHtdudq8AjVfO+WNWDE2ibMWYkbHw8EX4DtkQ4KLG9YujfJHU4IuQTztytDTuyRbLPPRKsYedHAXnjkuWH3I4Wo4rSpRJWH9G3QQ4DgemB7bbRDOfe+ir3GixICql3PhCr9tKieA5Bt64lAUfHqtEy06Dk7iSNuk09HOYFfBdAliMxvSHks821AQbooct9cDkK1r5K2HHFGfwegaU04Yb9jjSQnUVbtsye/CvUqiaSAMlHf1mkQzYW9E8ENQIUED0ZavSKrhlx7Y1WfyFK0hWolSLwOgwlh3+uXor50TK53Jn8TI+d+U15kWQ4cTPQNDGnuYQQpAcLg/lmvJRWZcELvFzFMEU8C6LthRtnaE6r0xgPAM6bpYSU53lznkV7wbtEpamT+kpv+yciYAyCNukEI4cBuX"},$=i=>document.getElementById(i);
+let nl;try{nl=localStorage.getItem('aqc-lang')}catch{}
+nl=nl?nl==='nl':/^nl\b/i.test(navigator.language||'');document.documentElement.lang=nl?'nl':'en';
+const say=(e,n)=>$('msg').textContent=nl?n:e;
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),raw=window.fetch.bind(window),CH=L.chunk;
+const mem={get(){try{return sessionStorage.getItem('aqc-key')}catch{return null}},set(v){try{v?sessionStorage.setItem('aqc-key',v):sessionStorage.removeItem('aqc-key')}catch{}}};
+const importKey=b=>crypto.subtle.importKey('raw',b,'AES-GCM',false,['decrypt']);
+async function derive(p){const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(p.normalize('NFKC').trim()),'PBKDF2',false,['deriveBits']);
+  return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(L.salt),iterations:L.iter},k,256))}
+// each file: 8 random bytes, then pieces sealed one by one (piece number in the iv, "last piece" flag and file name checked too)
+const opener=(key,name,head)=>(n,last,d)=>{const iv=new Uint8Array(12);iv.set(head);new DataView(iv.buffer).setUint32(8,n);
+  return crypto.subtle.decrypt({name:'AES-GCM',iv,additionalData:new TextEncoder().encode(name+(last?'|1':'|0'))},key,d).then(b=>new Uint8Array(b))};
+async function whole(key,name,b){const un=opener(key,name,b.subarray(0,8)),out=[];for(let o=8,n=0;o<b.length;o+=CH+16,n++)out.push(await un(n,o+CH+16>=b.length,b.subarray(o,o+CH+16)));return new Blob(out)}
+function stream(key,name,res){const rd=res.body.getReader();let q=[],have=0,end=false,un=null,n=0;
+  const take=k=>{const a=new Uint8Array(k);let o=0;while(o<k){const c=q[0],m=Math.min(c.length,k-o);a.set(c.subarray(0,m),o);o+=m;m===c.length?q.shift():q[0]=c.subarray(m)}have-=k;return a};
+  return new ReadableStream({async pull(c){
+    while(!end&&have<=CH+16+(un?0:8)){const{done,value}=await rd.read();if(done)end=true;else if(value.length){q.push(value);have+=value.length}}
+    if(!un)un=opener(key,name,take(8));
+    const last=end&&have<=CH+16;c.enqueue(await un(n++,last,take(Math.min(have,CH+16))));if(last)c.close()}})}
+async function open_(key){
+  const list=JSON.parse(await (await whole(key,'list',b64(L.list))).text());
+  const get=async n=>{const r=await raw('d/'+list[n][0]);if(!r.ok)throw Error('net '+r.status);return whole(key,n,new Uint8Array(await r.arrayBuffer()))};
+  const url=async(n,edit)=>{let b=await get(n);if(edit)b=edit(await b.text());return URL.createObjectURL(new Blob([b],{type:list[n][1]}))};
+  let page=await (await get('index.html')).text();
+  const lib=n=>url(n,s=>s.replace(/(from\s*|import\s*)(["'])\.\//g,'$1$2aqc/'));
+  const used=Object.keys(list).filter(n=>n!=='index.html'&&!/\.module\.|\.core\./.test(n)&&(page.includes('"'+n+'"')||page.includes('('+n+')')));
+  const map=Object.fromEntries(await Promise.all(used.map(async n=>[n,await url(n)])));
+  const three=await lib('three.module.min.js'),core=await lib('three.core.min.js');
+  for(const n of used)page=page.replaceAll('"'+n+'"','"'+map[n]+'"').replaceAll('('+n+')','('+map[n]+')');
+  page=page.replace('{"three":"./three.module.min.js"}',JSON.stringify({three,'aqc/three.core.min.js':core}))
+    .replace('<meta charset="utf-8">','<meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive">');
+  window.fetch=async(f,o)=>{const e=typeof f==='string'&&Object.hasOwn(list,f)&&list[f];if(!e)return raw(f,o);
+    const r=await raw('d/'+e[0],o);return r.ok&&r.body?new Response(stream(key,f,r),{headers:{'content-type':e[1]}}):r.ok?new Response(await whole(key,f,new Uint8Array(await r.arrayBuffer()))):r};
+  document.open();document.write(page);document.close()}
+let busy=false;
+async function go(bytes,typed){try{await open_(await importKey(bytes));return true}catch(e){
+  if(e.name==='OperationError'){mem.set(null);if(typed)say('That password does not match.','Dat wachtwoord klopt niet.')}
+  else{console.error(e);say('The site could not load. Check your connection and try again.','De site kon niet laden. Controleer uw verbinding en probeer het opnieuw.')}return false}}
+$('f').onsubmit=async e=>{e.preventDefault();if(busy)return;busy=true;$('go').disabled=true;say('Opening…','Bezig met openen…');
+  try{const b=await derive($('pw').value),s=btoa(String.fromCharCode(...b));mem.set(s);if(await go(b,true))return}catch(x){console.error(x);say('This browser cannot open the site.','Deze browser kan de site niet openen.')}
+  busy=false;$('go').disabled=false;$('pw').select()};
+const k=mem.get();if(k){busy=true;$('go').disabled=true;go(b64(k),false).then(ok=>{if(!ok){busy=false;$('go').disabled=false}})}
+</script>
+</body>
+</html>
